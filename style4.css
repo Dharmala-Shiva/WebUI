@@ -1,0 +1,21 @@
+h2{
+    text-align: center;
+    color: blueviolet;
+}
+
+#table{
+    align-items: center;
+    width:100%;
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+#Header-row th{
+    border: 1px solid black;
+    padding: 8px;
+    background-color:aliceblue;
+}
+
+#Data-row td{
+    border: 1px solid grey;
+}

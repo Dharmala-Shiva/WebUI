@@ -1,0 +1,28 @@
+body{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 24px;
+    line-height: 1.5;
+    font-size: 1.5 remS;
+    color: rgb(17, 231, 167);
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: uppercase;
+    text-decoration: underline;
+    color: rgb(0,0,0);
+}
+#image{
+    align-items:flex-end;
+    width: 250px;
+    height: 250px;
+    float: right;
+    margin: 10px;
+}
+#para{
+    text-align: justify;
+    color: rgba(17, 231, 167,1);
+}
+html{
+    background-color: rgb(225, 231, 234);
+}

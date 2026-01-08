@@ -1,0 +1,32 @@
+h2{
+    color: blueviolet;
+    padding: 20px;
+    text-align: center;
+}
+/*text decoration is used to remove underline in links*/
+a{
+    text-decoration: none;
+}
+#Footer-links{
+    background-color: ghostwhite;
+    padding: 10px;
+    margin-top: 20px;
+}
+#Footer{
+   list-style: none;
+   /*display: flex;*/
+}
+.copyright{
+    color: aquamarine;
+}
+.location{
+    color:grey;
+}
+#jobs{
+    max-width: 500px;
+    margin:auto;
+    padding: 10px;
+}
+.apply{
+    float: right;
+}

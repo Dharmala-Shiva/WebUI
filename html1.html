@@ -1,0 +1,95 @@
+<!-- 'a' tag is an anchorElement used to link another website-->
+<!-- 'href' attribute modify how link element behaves-->
+<!-- 'target' attribute used to open a website in new page,by default link opens in current page-->
+<a href="https://www.youtube.com/" target="_blank">YouTube</a>
+<!-- In html,extra spaces are Ignored also new line-->
+<p>                         
+  Paragraph      Text <!-- generaly html uses 2 spaces for Indent-->
+</p>
+
+<!--'style' tag is used to write css code-->
+<!--right side of : is 'css property' and left side of : 'css value'-->
+<!--'color' attribute only changes TextColor-->
+<!--'border-radius' attribute is used to set border curve -->
+<!--'cursor' tag is used to set arrow to pointer i.e hand-->
+<!--'border-style' attribute is used to set a unique color with solid-->
+<!--'margin' attribute is used to set gap-->
+<!--'hover' is used to change inside or over the button when cursor is on the button 'opacity' is used to slight change i.e
+  fadeout and fadein and it takes 0-1 as input-->
+<!--'active' is used to change when we click on the button-->
+<!--'trasition' is used handle and event smoothly it takes 2 values 1value-what transition and 2value-how long does transiton take in seconds-->
+<!--'box-shadow' is an attribute is used to set shadow,it takes 3parameters and 1shadowcolor 1-horzontal 2-vertical 3-blur -->
+
+<STYLE>
+  .subscribe{
+    background-color: rgb(198, 7, 7);
+    color: white;  
+    border:none;
+    height: 30px;
+    width: 100px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right:10px ;
+    transition: opacity 0.15s;
+  }
+
+  .subscribe:hover{
+    background-color:green;
+    opacity: 0.8;
+  }
+  .subscribe:active{
+    background-color:blue;
+  }
+
+  .join{
+    background-color: white;
+    border-color:  rgb(0, 115, 255);
+    border-style: solid;
+    border-width: 1px;
+    color:   rgb(0, 115, 255);
+    height: 30px;
+    width:60px;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background-color 0.15s, color 0.15s;
+  }
+
+  .join:hover{
+    background-color: rgb(0, 115, 255); 
+    color: white;
+  }
+  .join:active{
+    opacity: 0.6;
+  }
+
+  .tweet{
+    background-color: rgb(0, 115, 255);
+    height: 30px;
+    width:70px;
+    color:white;
+    border: none;
+    border-radius: 15px; 
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: box-shadow 0.15s;
+  }
+
+  .tweet:hover{
+    box-shadow: 4px 4px 4px black;
+  }
+
+</STYLE>
+<button class="subscribe">
+  SUBSCRIBE
+</button>
+<!--'class' attriute is used to lable and '.' operator is used to target particular class-->
+<button class="join">
+  JOIN
+</button>
+<button class="Tweet">
+  Tweet
+</button>
+
+<hr>

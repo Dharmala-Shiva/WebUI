@@ -1,0 +1,14 @@
+h2{
+    text-align: center;
+    color: darkblue;
+}
+#Demo{
+    text-align: left;
+    color: aqua;
+}
+#logo{
+    height: 300px;
+    width: 300px;
+    border: 20px solid cadetblue;
+    padding: 10px solid red;
+}

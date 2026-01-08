@@ -1,0 +1,37 @@
+#application{
+    max-width: 500px;
+    margin: auto;
+    padding: 0 8px;
+}
+
+.form-group {
+margin: 0;
+}
+
+#application-form label{
+    font-weight: 600;
+}
+
+#application-form input,select,textarea{
+    padding: 5px;
+    font-size: 1.5rem;
+    margin-top: 5px;
+    border-radius: 5px;
+    border-color: 2px solid blue;
+}
+
+.form-group input[type="checkbox"]{
+   width: 16px;
+   height:16px
+}
+
+.form-group textarea{
+    width: 80%;;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.form-group input[type="submit"]{
+    background-color: cyan;
+    color: black;
+    cursor: pointer;
+}

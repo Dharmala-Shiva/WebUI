@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+    <link rel="StyleSheet" href="style6.css">
+</head>
+<body background="grey">
+    <div id="application">
+        <h2>Application For
+            m</h2>
+        <!-- <form> tag is used to start a from -->
+            <!-- <input>,<select>, and <textarea> tag is used to create form feilds for user to input data-->
+                <!-- <label> tag to create  label for each input field -->
+                    <!-- set "action" and "method" attributes to configurate where the results are sent-->
+        <form id="application-form" action="https://formbold.com/s/6MaO1" method="post">
+            <div class="form-group">
+                <label for="Name">Name</label><br>
+                <input type="text" id="name" name="name" required placeholder="Shiva">
+            </div>
+            <div class="form-group">
+                <label for="DOB">Date Of Birth
+                </label><br>
+                <input type="date" id="DOB" name="DOB" required >
+            </div>
+            <div class="form-group">
+                <label for="email">
+                 Email
+                </label><br>
+                <input type="email" id="email" name="email" required placeholder="Shiva2004@gmail.com">
+            </div>
+            <div class="form-group">
+                <label for="Password">Password</label>
+                <br>
+                <input type="password" id="Password" name="Password" required>
+            </div>
+            <div class="form-group">
+                <label for="Phone">Phone.no</label><br>
+                <input type="tel" id="phone" name="phone" required placeholder="+919381556375">
+            </div>
+            <div>
+                <label for="message" >Message</label><br>
+                <textarea id="message" name="message" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="position">Position Applied</label><br>
+                <select id="position" name="position Applied" required>
+                    <option>Select Position</option>
+                    <option value="frontend">Frontend Developer</option>
+                    <option value="fullstack">Full Stack Developer</option>
+                    <option value="Engineering Design">Engineering Design</option>
+                    <option value="Civil">Civil</option>
+                </select>
+            </div>
+            <div class="form-group" >
+                 <label for="resume">Upload Resume</label><br>
+                 <input type="file" id="resume" name="resume" accept=".pdf,.docx,.doc,.png">
+            </div>
+            <div class="form-group">
+                
+                  <label for="coverletter">Cover Letter</label><br>
+                  <textarea id="coverletter" name="coverletter" placeholder="Explain how you suitable to selected position"></textarea>
+            </div>
+            <div class="form-group">
+                <input type="checkbox" id="terms" name="terms">
+                  <label for="terms">I agree the terms and conditions</label><br>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="submit">
+            </div>
+
+        </form>
+
+    </div>
+</body>
+</html>
